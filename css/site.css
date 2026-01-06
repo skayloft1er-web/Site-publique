@@ -1,0 +1,579 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/*page principale */
+body {
+  height: 65vh;
+  text-align: center;
+  background-image: url("/top3/top eliott/image/NEUMORPHIC_CIRCLES_BACKGROUND.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: rgb(153, 136, 185);
+  font-family: 'Times New Roman', Times, serif;
+
+}
+
+.body-home {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.header-home {
+  height: 15vh;
+  background: linear-gradient(to top, #f0f0f000, #0000005b);
+  color: rgb(141, 132, 132);
+}
+
+.footer-home {
+  height: 20vh;
+  background: linear-gradient(to bottom, #f0f0f000, #0000005b);
+  color: rgb(39, 36, 36);
+}
+
+.main-home {
+  height: 65vh;
+}
+
+*/ .li-home {
+  list-style-type: none;
+
+}
+
+.lien {
+  transition: 0.5s;
+}
+
+.lien:hover {
+  transform: scale(1.05) rotate(3deg);
+  transition: transform 0.3s;
+
+}
+
+.image {
+  width: 150px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 8px 8px rgba(75, 17, 209, 0.801);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.image-Stevan {
+  width: max-content;
+  height: 200px;
+  border-radius: 25px;
+  box-shadow: 0 12px 10px rgba(62, 33, 130, 0.801);
+  transition: 0.5s;
+}
+
+.image-Stevan:hover {
+  transition: 0.5s;
+}
+
+.image:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  transition: 0.5s;
+}
+
+/*Page home Stevan*/
+.home-body-stevan {
+  /*test*/
+  background-image: url("/top3/top Stevan/stock_image_Stevan/this-game-is-not-getting-delayed-i-believe-v0-kd3f50mwf1qf1.png");
+  /*background-size: contain;*/
+  /*background-repeat: no-repeat;*/
+  background-attachment: fixed;
+  background-size: 100vw;
+  background-attachment: scroll;
+  background-position-y: 37%;
+  height: 55vh;
+  
+}
+.main-home{
+  margin-top: 200px;
+  
+}
+.home-footer-stevan {
+  margin-top: auto;
+  min-height: 15vh;
+}
+
+.home-main-stevan {
+  height: 65vh;
+}
+
+.home-stevan {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-image: url("../top Stevan/{C1181B20-EDEF-41D0-B61F-01AAA171A10E}.png");
+}
+.portail-IE{
+  margin-top: 50px;
+  margin-bottom: 50px;
+  border-radius: 10px;
+  text-decoration: none;
+  background: linear-gradient(to top, rgb(209, 106, 46), rgb(246, 222, 84));
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.Inazuma-Eleven-link{
+  text-decoration: none;
+  color: rgb(255, 239, 98);
+}
+/*Page Inazuma Eleven Stevan*/
+.Inazuma-Eleven{
+  background-image: url("/top3/top Stevan/stock_image_Stevan/16x9_InazumaElevenVictoryRoad_EN.jpg");
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.Inazuma-Eleven-main{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.Inazuma-Eleven-header {
+  height: 55vh;
+  background-image: url("/top3/top Stevan/stock_image_Stevan/this-game-is-not-getting-delayed-i-believe-v0-kd3f50mwf1qf1.png");
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: 100vw;
+  background-attachment: scroll;
+  background-position-y: 37%;
+
+  /*display: flex;
+    justify-content: center;
+    align-items: center;*/
+
+  font-size: 2rem;
+  color: rgb(255, 255, 255);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.Inazuma-Eleven-section-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90%;
+}
+
+.Inazuma-Eleven-h1 {
+  background: linear-gradient(to left, rgb(228, 77, 112), rgb(246, 235, 84));
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transition: 0.5s;
+}
+
+#Inazuma-Eleven-h1-bg{
+  background-color: rgba(0, 0, 0, 0.308);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.Inazuma-Eleven-h1:hover {
+  background: linear-gradient(to right, rgb(228, 200, 77), rgb(44, 197, 138));
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transition: 0.5s;
+}
+
+.Inazuma-Eleven-nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  gap: 2rem;
+  margin-top: 1rem;
+
+  background: linear-gradient(to left, rgb(228, 77, 112), rgb(246, 235, 84));
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transition: 0.5s;
+}
+
+.Inazuma-Eleven-nav:hover {
+  background: linear-gradient(to right, rgb(230, 210, 121), rgb(44, 197, 138));
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transition: 0.5s;
+}
+
+.Inazuma-Eleven-section {
+  background-color: rgba(70, 63, 63, 0.267);
+  margin-right: 40px;
+  margin-left: 40px;
+  border-radius: 5px;
+  width: fit-content;
+  transition: 0.5s;
+}
+.Inazuma-Eleven-section:hover{
+  background-color: rgba(70, 63, 63, 0.527);
+  transition: 0.5s;
+}
+.Inazuma-Eleven-div{  
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-direction: row;
+
+  text-align: left;
+  background: linear-gradient(to right, rgb(40, 218, 158), rgb(39, 124, 236));
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 20px;
+  gap: 10px;
+  font-weight: bold 1px #d3d3d3;
+  
+}
+.Inazuma-Eleven-div:hover{  
+  background: linear-gradient(to bottom right, rgb(228, 77, 112), rgb(246, 235, 84));  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transition: 0.5s;
+}
+.Inazuma-Eleven-div-1{  
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-direction: row;
+
+  text-align: left;
+  background: linear-gradient(to right, rgb(228, 77, 112), rgb(246, 235, 84));  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 20px;
+  gap: 10px;
+  padding: 40px;
+  
+}
+.IE-Manga {
+  text-align: center;
+}
+
+.IE-Anime {
+  text-align: center;
+}
+.Inazuma-Eleven-jeux{
+  margin: 100px;
+  background-color: rgba(150, 141, 141, 0.205);
+  border-radius: 5px;
+  width: fit-content;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-direction: column;
+  text-align: left;
+  
+  color: rgb(39, 35, 31);
+  font-size: 20px;
+  transition: 0.5s;
+}
+.Inazuma-Eleven-jeux:hover{
+  background-color: rgba(70, 63, 63, 0.527);
+  transition: 0.5s;
+}
+.Inazuma-Eleven-Anime{
+  margin: 100px;
+  background-color: rgba(150, 141, 141, 0.205);
+  border-radius: 5px;
+  width: fit-content;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-direction: row;
+  text-align: left;
+  
+  color: rgb(39, 35, 31);
+  font-size: 20px;
+  transition: 0.5s;
+}
+.Inazuma-Eleven-Anime:hover{
+  background-color: rgba(70, 63, 63, 0.527);
+  transition: 0.5s;
+}
+.Inazuma-Eleven-Manga{
+  margin: 100px;
+  background-color: rgba(150, 141, 141, 0.205);
+  border-radius: 5px;
+  width: fit-content;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-direction: row;
+  text-align: left;
+  
+  color: rgb(39, 35, 31);
+  font-size: 20px;
+  transition: 0.5s;
+}
+.Inazuma-Eleven-Manga:hover{
+  background-color: rgba(70, 63, 63, 0.527);
+  transition: 0.5s;
+}
+.IE-anime{
+  list-style: none;
+  margin: 40px;
+}
+.IE-jeux{
+  list-style: none;
+  margin: 40px;
+}
+.IE-manga{
+  list-style: none;
+  margin: 40px;
+}
+.Inazuma-Eleven-footer{
+  margin-top: auto;
+  padding: 20px;
+  background-color:rgba(39, 35, 31, 0.288);
+}
+.IE-footer-section{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-direction: row;
+  text-align: center;
+  background: linear-gradient(to left, rgb(228, 77, 112), rgb(246, 235, 84));  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 20px;
+  gap: 10px;
+  padding: 40px;
+}
+.IE-footer-1{
+  height: 25vh;
+}
+.IE-footer-2{
+  height: 25vh;
+}
+.IE-footer-3{
+  height: 25vh;
+}
+.IE-footer-4{
+  height: 25vh;
+}
+.IE-footer-copyright{
+  text-align: center;
+  margin-top: 20px;
+  color: rgb(255, 255, 255);
+}
+/* Fin page Inazuma Eleven */
+/*Début page L2B*/
+.L2B{
+  background-image: url("../top Stevan/stock_image_Stevan/{C1181B20-EDEF-41D0-B61F-01AAA171A10E}.png");
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+}
+.L2B-section-header {
+  height: 55vh;
+  background-image: url("../top Stevan/stock_image_Stevan/94bois_vol2.jpg");
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: 100vw;
+  background-attachment: scroll;
+  background-position-y: 40%;
+  font-size: 2rem;
+  color: rgb(214, 252, 255);
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.L2B-section-nav{  
+  
+}
+.L2B-nav{
+  list-style-type: none;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: flex-end;
+  font-size: 2rem;
+
+  background: linear-gradient(to top left, rgb(88, 137, 226), rgb(214, 252, 255));  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transition: 0.5s;
+}
+.L2B-section-main{
+  background-color: rgba(31, 34, 39, 0.466);
+  
+}
+.L2B-description{
+  
+  background: linear-gradient(to top left, rgb(88, 137, 226), rgb(214, 252, 255));  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 20px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  
+}
+/*Fin page L2B*/
+/*Page home eliott*/
+aside {
+  background-color: rgb(12, 101, 202);
+  padding: 20px;
+  width: 5rem;
+  height: 40rem;
+  transition: background-color 0.3s ease;
+}
+
+aside :hover {
+  background-color: dodgerblue;
+  color: white
+}
+
+.bodyeliotthome {
+
+
+  background-color: rgb(24, 54, 224);
+  max-height: 70vh;
+  margin-bottom: 150px;
+}
+
+.footereliotthome {
+  min-height: 15vh;
+  color: red;
+}
+
+.headereliotthome {
+  height: 15vh;
+}
+
+.footereliotthome:hover {
+  transform: scale(1.8);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.articleeliotthome {
+  display: flex;
+  flex-direction: column;
+
+
+  padding-bottom: 50rem;
+}
+
+.imageeliott {
+  width: 400px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 12px 10px rgba(75, 17, 209, 0.801);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.image-Stevaneliott {
+  width: max-content;
+  height: 200px;
+  border-radius: 25px;
+  box-shadow: 0 12px 10px rgba(62, 33, 130, 0.801);
+  transition: 0.5s;
+}
+
+.hreliott {
+  border: none;
+  height: 4px;
+  background: linear-gradient(to right, rgb(255, 0, 170), #09eee2);
+  width: 60%;
+  margin: 30px auto;
+  border-radius: 2px;
+}
+
+.lien_autrepage {
+  display: flex;
+  flex-direction: row;
+  padding-left: 20rem;
+  margin-bottom: 50rem;
+}
+
+
+.imageeliott:hover {
+  transform: scale(1.27);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.lienstevanhomeeliott {
+  transition: 0.5s;
+}
+
+/*page snk */
+.bodyhomesnk {
+  display: flex;
+  flex-direction: column;
+  color: black;
+  background-image: url("/top3/top eliott/image/ChatGPT Image 25 nov. 2025, 09_04_09.png");
+}
+
+header {}
+
+main {}
+
+.imagebattaillonsnk {
+
+  object-fit: cover;
+  border-radius: 12px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.imagebattaillonsnk:hover {
+
+  transform: scale(1.10);
+
+
+}
+
+.storysnk {
+  width: 500px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+  transition: transform 0.2s ease-in-out;
+}
+
+.storysnk:hover {
+  transform: scale(1.1);
+}
+
+.footersnk1 {
+  display: flex;
+  flex-direction: column;
+
+  color: black;
+  min-height: 15rem;
+
+}
+
+/*battaillon exploration*/
+.imagehautpageexploration{
+
+  border-radius: 4px;
+
+}
+.Lancefimg{
+
+  height: 300px;
+  width:300px;
+}
+.persopp{
+  height: 150px;
+  width: 170px;
+  margin-left: 15px;
+}
